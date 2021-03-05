@@ -1,5 +1,6 @@
 ### Business Requirements
-If a study has one or more Investigational New Drugs, the Coordinator must provide the 
+- If a study has one or more Investigational New Drugs, the Coordinator must provide the FDA assigned number for each.
+- If a study is exempt, 
 
 ### Protocol Builder Interface
 If Coordinators specify in PB an Investigational New Drug is used in the study, the IRB API Details variable IS_IND is set to 1 (true). If true, PB provides fields to enter up to three IND #s, if they are available, in the IRB API Details variables IND_1, IND_2 and IND_3.  The Coordinator is also asked if the drug was developed at UVA, and if so, the IRB API Details variable IS_UVA_IND is set to 1 (true).
