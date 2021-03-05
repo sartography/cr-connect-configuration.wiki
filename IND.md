@@ -15,7 +15,8 @@ A 07/08/20 data dump of IRB data indicated 40% of 293 studies had IS_IND = 1. Of
 ### Study Dashboard Menu Dependencies
 | State | Condition |
 |-------|-----------|
-| Required | IRB API Details variable IS_IND |
+| Required | IRB API Details variable IS_IND is 1 |
+| Hidden | IRB API Details variable IS_IND is 0 or Null |
 
 ### Workflow Description
 In the _**Load IND Data**_ script task the variables indicated above, IS_IND, IND_1, IND_2, IND_3 and IS_UVA_IND are pulled from the IRB API Details endpoint.  Additionally, the list of PB Sponsors is configured into enum dropdown format to be used for indicating the IND holder.
