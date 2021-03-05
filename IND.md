@@ -1,0 +1,25 @@
+If Coordinators specify in PB an Investigational New Drug is used in the study, the IRB API Details variable IS_IND is set to 1 (true). If true, PB provides fields to enter up to three IND #s, if they are available, in the IRB API Details variables IND_1, IND_2 and IND_3.
+
+The IND numbers are not always available during the initial completion of the PB, but must be available at the time of submission to the IRB unless the study is exempt. In a scenario where the submission was accepted with one or more missing IND #s IRB personnel will enter them as received in their system and updating CRC2 is not required.
+
+This task allows the coordinator to add additional information about each drug and the holder of the IND # issued by the FDA. If IS_IND is set to 1 (true) and no number is entered into IND+1, 2 and/or 3, the assumption is made that at least one IND number will be available before the submission to the IRB or an accepted reason for omission of the number(s) has been approved. At the end of the IND_1 and IND_2 forms, a question prompts if another number is available. A 07/08/20 data dump of IRB data indicated 40% of 293 studies had IS_IND = 1. Of those, 91 had an IND_1 number entered, 1 had an IND_2 number entered and none had an IND_3 number entered.
+
+No documents are produced from this workflow. The CTO office enters the workflow and reviews by stepping through the forms.
+
+The information that is needed is:
+
+Holder Type
+Industry
+UVA PI
+Other PI
+Other Colleges and Universities
+IND Exempt
+Not Applicable
+Holder Name
+Pulled from IRB sponsor list
+Name if Not Found in IRB sponsor list
+Free text entry
+Drug Biologic Name
+Free text entry
+IND Number
+Free text entry
