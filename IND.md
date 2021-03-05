@@ -1,6 +1,6 @@
 ### Business Requirements
 - If a study has one or more Investigational New Drugs, the Coordinator must provide the FDA assigned number for each.
-- If a study is exempt, 
+- If a study is exempt, no IND numbers or Holder names are required
 
 ### Protocol Builder Interface
 If Coordinators specify in PB an Investigational New Drug is used in the study, the IRB API Details variable IS_IND is set to 1 (true). If true, PB provides fields to enter up to three IND #s, if they are available, in the IRB API Details variables IND_1, IND_2 and IND_3.  The Coordinator is also asked if the drug was developed at UVA, and if so, the IRB API Details variable IS_UVA_IND is set to 1 (true).
@@ -11,6 +11,11 @@ The IND numbers are not always available during the initial completion of the PB
 
 ### CRC1 Stats
 A 07/08/20 data dump of IRB data indicated 40% of 293 studies had IS_IND = 1. Of those, 91 had an IND_1 number entered, 1 had an IND_2 number entered and none had an IND_3 number entered.
+
+### Study Dashboard Menu Dependencies
+| State | Condition |
+|-------|-----------|
+| Required | IRB API Details variable IS_IND |
 
 ### Workflow Description
 In the _**Load IND Data**_ script task the variables indicated above, IS_IND, IND_1, IND_2, IND_3 and IS_UVA_IND are pulled from the IRB API Details endpoint.  Additionally, the list of PB Sponsors is configured into enum dropdown format to be used for indicating the IND holder.
