@@ -1,11 +1,63 @@
-Home
+<a href="https://github.com/sartography/cr-connect-configuration/wiki">Home</a>
 
 <ul>
 <li>From PB</li>
 <ul>
+<li>Protocol Builder Data</li>
 <li>Personnel</li>
 <li>Documents & Approvals</li>
 <li>IDE Supplement Info</li>
-<li>[IND Info](https://github.com/sartography/cr-connect-configuration/wiki/IND)</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IND">IND Info</a></li>
+</ul>
+</ul>
+<ul>
+<li>Core Info</li>
+<ul>
+<li>Protocol</li>
+<li>Core Info Workflow</li>
+<li>Data Security Plan</li>
+<li>Non-UVA Institutional Approval</li>
+<li>Informational</li>
+</li>
+</ul>
+</ul>
+<ul>
+<li>Finance</li>
+<ul>
+<li>Non-Funded Agreement</li>
+<li>GPR Submission</li>
+<li>PTAO Entry</li>
+<li>Sponsor Funding Source</li>
+<li>Budget</li>
+<li>External Funding</li>
+<li>BCA</li>
+<li>Contract</li>
+</ul>
+</ul>
+<ul>
+<li>Approval</li>
+<ul>
+<li>Conflict of Interest Committee</li>
+<li>Department Chair Approval</li>
+<li>ESCRO Outcome</li>
+<li>FDA Certificate of Confidentiality</li>
+<li>FERPA/SBS Outcome</li>
+<li>GMEC Outcome/li>
+<li>GRIME Outcome</li>
+<li>Institutional Biosafety (IBC) Outcome</li>
+<li>IDS Submission</li>
+<li>IDS Waiver</li>
+<li>Institutional Biosafety Committee (IBC Number)</li>
+<li>IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
+<li>Neonatal ICU Committee (by NICU)</li>
+<li>New Medical Device Questions</li>
+<li>Non-UVA Institutional Approval</li>
+<li>Non-UVA IRB Approval: Initial and Last Continuation</li>
+<li>Radioactive Drug Research Committee (RDRC)</li>
+<li>RSC/HIRE Standard Radiation Language</li>
+<li>RSC/HIRE Approval</li>
+<li>SOM CTO Review and Outcome (by CTO)</li>
+<li>Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
+</ul>
 
 
