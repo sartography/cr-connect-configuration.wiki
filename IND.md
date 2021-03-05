@@ -27,7 +27,7 @@ The _**IS_IND?**_ exclusive gateway checks to see if the IS_IND variable from PB
 
 The _**Confirm IND Status**_ user task allows the coordinator to confirm or change the interpretation of the information pulled from PB and add additional information about each drug. and the holder of the IND # issued by the FDA. If IS_IND is set to 1 (true) and no number is entered into IND+1, 2 and/or 3, the assumption is made that at least one IND number will be available before the submission to the IRB or an accepted reason for omission of the number(s) has been approved. At the end of the IND_1 and IND_2 forms, a question prompts if another number is available. 
 
-![Confirm Section](![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/594e5a1a-e58c-4015-b2a2-7f227c4a6474))
+![Confirm Section](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/594e5a1a-e58c-4015-b2a2-7f227c4a6474)
 
 ### Documents
 No documents are produced from this workflow. The CTO office enters the workflow and reviews by stepping through the forms.
