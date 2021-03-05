@@ -34,7 +34,7 @@ These variable are then passed through two decision tables, _**IND Number Check*
 
 The _**IS_IND?**_ exclusive gateway checks to see if the IS_IND variable from PB was converted to True and if so, continues with the workflow.  If not, it takes the Coordinator to the _**Show Contact Support**_ manual task which informs the Coordinator that they should not be in this workflow and instructs them to contact support.  This should only occur if there is a failure of the menu logic.
 
-The _**Confirm IND Status**_ user task allows the coordinator to confirm or change the interpretation of the information pulled from PB and add additional information about each drug.  This includes the IND holder type of the IND # issued by the FDA. If IS_IND is set to 1 (true) and no number is entered into IND+1, 2 and/or 3, the assumption is made that at least one IND number will be available before the submission to the IRB or an accepted reason for omission of the number(s) has been approved. At the end of the IND_1 and IND_2 forms, a question prompts if another number is available. 
+The _**Confirm IND Status**_ user task allows the coordinator to confirm or change the interpretation of the information pulled from PB and add additional information about each drug, which includes the holder type and drug/biologic name. If the _**IND Number Check**_ determines that the study might be exempt, a question to confirm or refute the assumption is provided.  
 
 ![Confirm Section](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/594e5a1a-e58c-4015-b2a2-7f227c4a6474)
 
