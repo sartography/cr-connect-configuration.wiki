@@ -32,6 +32,8 @@ The _**Confirm IND Status**_ user task allows the coordinator to confirm or chan
 ### Documents
 No documents are produced from this workflow. The CTO office enters the workflow and reviews by stepping through the forms.
 
+
+
 The information that is needed is:
 
 Holder Type
