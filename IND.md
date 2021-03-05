@@ -1,16 +1,25 @@
 ### Business Requirements
-- If a study has one or more Investigational New Drugs, the Coordinator must provide the FDA assigned number for each.
-- If a study is exempt, no IND numbers or Holder names are required
+- If a study has one or more Investigational New Drugs, the Coordinator must provide the FDA assigned number for each in PB if available.
+- If a study is exempt, no IND numbers or Holder names are required.
+- If the Holder is available in the PB, the coordinator will include them there as a Sponsor and made available in CRC2 to select.
+- If the Holder is not available in PB, CRC2 will allow the Coordinator to...
+  - Select from UVA LDAP entries if the Holder is a UVA PI
+  - Enter as free text if Holder is not a UVA PI or the UVA PI was not found in LDAP
+- If applicable, the IND Holder Type will be specified as:
+  - Industry
+  - UVA PI
+  - Other PI
+  - Other Colleges and Universities
+- The Coordinator will provide the biologic drug name for each IND, if available.
+- The IND numbers are not always available during the initial completion of the PB, and do not need to be available for the IRB pre-review, but must be available at the time of final submission to the IRB unless the study is exempt. In a scenario where the submission was accepted with one or more missing IND #s IRB personnel will enter them as received in their system and updating PB/CRC2 is not required.
 
 ### Protocol Builder Interface
 If Coordinators specify in PB an Investigational New Drug is used in the study, the IRB API Details variable IS_IND is set to 1 (true). If true, PB provides fields to enter up to three IND #s, if they are available, in the IRB API Details variables IND_1, IND_2 and IND_3.  The Coordinator is also asked if the drug was developed at UVA, and if so, the IRB API Details variable IS_UVA_IND is set to 1 (true).
 
 The Coordinator should also enter in PB the Holder of each IND number as a Sponsor.   
 
-The IND numbers are not always available during the initial completion of the PB, and do not need to be available for the IRB pre-review, but must be available at the time of final submission to the IRB unless the study is exempt. In a scenario where the submission was accepted with one or more missing IND #s IRB personnel will enter them as received in their system and updating CRC2 is not required.
-
 ### CRC1 Stats
-A 07/08/20 data dump of IRB data indicated 40% of 293 studies had IS_IND = 1. Of those, 91 had an IND_1 number entered, 1 had an IND_2 number entered and none had an IND_3 number entered.
+[A 7/20/2020 analysis of IND data in CRC1](https://app.zenhub.com/files/223421082/9a0b0960-b097-4597-97e2-4b1c6ee789d6/download) indicated 40% of 293 studies had IS_IND = 1. Of those, 91 had an IND_1 number entered, 1 had an IND_2 number entered and none had an IND_3 number entered.
 
 ### Study Dashboard Menu Dependencies
 | State | Condition |
@@ -31,23 +40,3 @@ The _**Confirm IND Status**_ user task allows the coordinator to confirm or chan
 
 ### Documents
 No documents are produced from this workflow. The CTO office enters the workflow and reviews by stepping through the forms.
-
-
-
-The information that is needed is:
-
-Holder Type
-Industry
-UVA PI
-Other PI
-Other Colleges and Universities
-IND Exempt
-Not Applicable
-Holder Name
-Pulled from IRB sponsor list
-Name if Not Found in IRB sponsor list
-Free text entry
-Drug Biologic Name
-Free text entry
-IND Number
-Free text entry
