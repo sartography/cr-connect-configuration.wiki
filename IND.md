@@ -6,9 +6,9 @@ The Coordinator should also enter in PB the Holder of each IND number as a Spons
 The IND numbers are not always available during the initial completion of the PB, and do not need to be available for the IRB pre-review, but must be available at the time of final submission to the IRB unless the study is exempt. In a scenario where the submission was accepted with one or more missing IND #s IRB personnel will enter them as received in their system and updating CRC2 is not required.
 
 ### Workflow Description
-In the **Load IND Data** script task the variables indicated above, IS_IND, IND_1, IND_2, IND_3 and IS_UVA_IND are pulled from the IRB API Details endpoint.  Additionally, the list of PB Sponsors is configured into enum dropdown format to be used for indicating the IND holder.
+In the _**Load IND Data**_ script task the variables indicated above, IS_IND, IND_1, IND_2, IND_3 and IS_UVA_IND are pulled from the IRB API Details endpoint.  Additionally, the list of PB Sponsors is configured into enum dropdown format to be used for indicating the IND holder.
 
-These variable are then passed through two decision tables, IND Number Check and UVA IND Check.  
+These variable are then passed through two decision tables, _**IND Number Check**_ and UVA IND Check.  The IND Number Check decision table determines if there were any IND numbers entered in PB and if not, the study is defaulted to be Exempt.  The **_UVA IND Check_** converts the PB results if 1 or 0 to True or False
 
 This workflow allows the coordinator to add additional information about each drug and the holder of the IND # issued by the FDA. If IS_IND is set to 1 (true) and no number is entered into IND+1, 2 and/or 3, the assumption is made that at least one IND number will be available before the submission to the IRB or an accepted reason for omission of the number(s) has been approved. At the end of the IND_1 and IND_2 forms, a question prompts if another number is available. A 07/08/20 data dump of IRB data indicated 40% of 293 studies had IS_IND = 1. Of those, 91 had an IND_1 number entered, 1 had an IND_2 number entered and none had an IND_3 number entered.
 
