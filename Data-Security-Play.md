@@ -1,0 +1,16 @@
+### Business Requirements
+
+### Protocol Builder Interface
+This workflow does not rely on data from PB. 
+
+### CRC1 Stats
+This workflow does not have any CRC1 stats.
+
+### Study Dashboard Menu Dependencies
+| State | Condition |
+|-------|-----------|
+
+### Workflow Description
+
+### Documents
+No documents are produced from this workflow.
