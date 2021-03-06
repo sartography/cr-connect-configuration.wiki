@@ -15,7 +15,7 @@
 <ul>
 <li>Protocol</li>
 <li>Core Info Workflow</li>
-<li>Data Security Plan</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li>Non-UVA Institutional Approval</li>
 <li>Informational</li>
 </li>
