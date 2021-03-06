@@ -4,7 +4,7 @@
 <li>From PB</li>
 <ul>
 <li>Protocol Builder Data</li>
-<li>Personnel</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Personnel">Personnel</a></li>
 <li>Documents & Approvals</li>
 <li>IDE Supplement Info</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IND">IND Info</a></li>
