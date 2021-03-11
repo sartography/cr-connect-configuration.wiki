@@ -51,5 +51,9 @@ The next section sets information needed for the PI and Dept. Chair.  For the PI
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/68be394b-cdd8-4088-8209-83f3de176170)
 
+The last part of the workflow presents the remaining personnel by the group they were added to in the initial script task and allows the Coordinator to specify by group or individually if they should have full study access in CRC2 and/or receive email notifications, or not.
+
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/0cb289ff-81df-4d6e-99bf-bcd53a6a5f86)
+
 ### Documents
 No documents are produced from this workflow.
