@@ -39,9 +39,13 @@ The workflow then checks to see if any of the other Computing IDs are invalid, a
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/482dfa5c-be8c-4745-9060-b597f102030b)
 
-The
+The next section of the workflow runs the PI and Dept. Chair LDAP E0 information through a script and parses out the School and Department abbreviations.  These abbreviations are then passed through respective decision tables to obtain the full name of the School and Department.  This information is then assigned to variables for later use.
 
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/86f1fcfb-2bde-4bdc-9469-ed8a8bbd4b09)
 
+The next section of the workflow then displays the School and Department information for the Dept. Chair and confirms if this is the Study's Responsible Organization.  If not, the Coordinator is prompted to correct this information.
+
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/0b4b4ac8-44eb-45e5-8ed4-99ed3093d761)
 
 ### Documents
 No documents are produced from this workflow.
