@@ -45,6 +45,7 @@ If the study is not exempt and a holder name is needed, there is a section for e
 - Selected from UVA's LDAP registry if not entered as a PB Sponsor and holder type is UVA PI
   - The option to enter as text is provided if the Coordinator was not found in the UVA LDAP search
 - Entered as text if not entered as PB Sponsor and holder type not UVA PI
+- Script tasks to configure the text entry user task, if needed, to mimic the enum format so the output is in a consistent format.
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/ac8fd34e-406a-44c0-a842-cb13d7995157)
 
