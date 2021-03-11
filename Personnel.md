@@ -43,7 +43,7 @@ The next section of the workflow runs the PI and Dept. Chair LDAP E0 information
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/86f1fcfb-2bde-4bdc-9469-ed8a8bbd4b09)
 
-The next section of the workflow then displays the School and Department information for the Dept. Chair and confirms if this is the Study's Responsible Organization.  If not, the Coordinator is prompted to correct this information.
+The next section of the workflow then displays the School and Department information for the Dept. Chair and confirms if this is the Study's Responsible Organization.  If not, the Coordinator is prompted to correct this information.  If so, or after correcting the information, the Responsible Organization School and Department are stored in study datastores for future use.
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/0b4b4ac8-44eb-45e5-8ed4-99ed3093d761)
 
