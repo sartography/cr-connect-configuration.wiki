@@ -6,7 +6,7 @@
 - The Coordinator should be able to confirm that the Department Chair's department is the Responsible Organization for the study and if not, either change the Department Chair to the Chair of the correct department or correct the incorrect School and/or Department.
 
 ### Protocol Builder Interface
-This workflow pulls all personnel information from PB. 
+This workflow pulls all personnel information from PB using study_info('investigators'). 
 
 ### CRC1 Stats
 This workflow does not have any CRC1 stats.
@@ -18,6 +18,7 @@ This workflow does not have any CRC1 stats.
 | Disabled | PI and/or Department Chair have not been specified in PB |
 
 ### Workflow Description
+
 
 ### Documents
 No documents are produced from this workflow.
