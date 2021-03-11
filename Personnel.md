@@ -39,8 +39,6 @@ The workflow then checks to see if any of the other Computing IDs are invalid, a
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/482dfa5c-be8c-4745-9060-b597f102030b)
 
-The
-
 
 
 ### Documents
