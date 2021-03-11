@@ -46,7 +46,7 @@ If the study is not exempt and a holder name is needed, there is a section for e
   - The option to enter as text is provided if the Coordinator was not found in the UVA LDAP search
 - Entered as text if not entered as PB Sponsor and holder type not UVA PI
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/38ee5259-0138-4beb-ad43-2ecc94e9211e)
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/ac8fd34e-406a-44c0-a842-cb13d7995157)
 
 ### Documents
 No documents are produced from this workflow. The CTO office enters the workflow and reviews by stepping through the forms.
