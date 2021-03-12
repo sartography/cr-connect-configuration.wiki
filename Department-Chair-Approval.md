@@ -9,8 +9,12 @@
   - [ ] Notify the Approver when the approval is requested.
     - [ ] Notify Associates as well
   - [ ] Notify the Requester when the Approver has approved the study.
+    - [ ] Notify Associates as well
   - [ ] Notify the Requester when the Approver has denied approval of the study.
+    - [ ] Notify Associates as well
   - [ ] Notify the Approver if the Requester has cancelled a previously requested and not yet completed approval.
+    - [ ] Notify Associates as well
+
 ### Protocol Builder Interface
 This workflow uses the Dept. Chair entered in PB as the default Approver. 
 
