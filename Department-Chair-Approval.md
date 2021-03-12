@@ -5,7 +5,12 @@
   - [ ] Protocol
 - [ ] CRC2 will provide a means for the Approver to provide notes if the request is denied.
 - [ ] CRC2 will produce the Department Chair Approval document which is included in the IRB Review package to verify the Department Chair or their proxy has reviewed and approved the study.
-
+- [ ] CRC2 will provide email notifications of the following events associated with this workflow:
+  - [ ] Notify the Approver when the approval is requested.
+    - [ ] Notify Associates as well
+  - [ ] Notify the Requester when the Approver has approved the study.
+  - [ ] Notify the Requester when the Approver has denied approval of the study.
+  - [ ] Notify the Approver if the Requester has cancelled a previously requested and not yet completed approval.
 ### Protocol Builder Interface
 This workflow uses the Dept. Chair entered in PB as the default Approver. 
 
