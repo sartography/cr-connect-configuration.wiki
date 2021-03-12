@@ -22,8 +22,11 @@ This workflow uses the Dept. Chair entered in PB as the default Approver.
 This workflow does not have any CRC1 stats.
 
 ### Study Dashboard Menu Dependencies
-| State | Condition |
-|-------|-----------|
+|   State  | Condition |
+|----------|-----------|
+| required |           |
+| disabled |           |
+|  hidden  |           |
 
 ### Workflow Description
 
