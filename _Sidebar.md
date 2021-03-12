@@ -38,7 +38,7 @@
 <li>Approval</li>
 <ul>
 <li>Conflict of Interest Committee</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-ApprovalDepartment Chair Approval"></a></li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
 <li>ESCRO Outcome</li>
 <li>FDA Certificate of Confidentiality</li>
 <li>FERPA/SBS Outcome</li>
