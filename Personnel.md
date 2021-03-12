@@ -30,8 +30,8 @@ The workflow starts by running the _**Load PB Personnel**_ script which pulls al
 - Sub-Investigator
   - Sub-Investigator - SI
 - Additional Personnel
-  -- Additional Coordinators - AS_C
-  -- Department Contact - DC
+  - Additional Coordinators - AS_C
+  - Department Contact - DC
 
 The workflow then confirms that a Principal Investigator and Department Chair were available in the PB Personnel, and that both have valid Computing IDs.  If any of these cases is false, a message that these are required and must be address is presented and the workflow is terminated until that time.
 
