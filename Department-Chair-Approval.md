@@ -24,9 +24,9 @@ This workflow does not have any CRC1 stats.
 ### Study Dashboard Menu Dependencies
 |   State  | Condition |
 |----------|-----------|
-| required |           |
-| disabled |           |
-|  hidden  |           |
+| required | Valid PI and DC entered in PB  |
+| disabled | Missing or invalid PI and/or DC entered in PB  |
+|  hidden  | Funding? |
 
 ### Workflow Description
 
