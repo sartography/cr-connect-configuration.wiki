@@ -8,13 +8,11 @@ PB - Protocol Builder
 [Protocol Builder Mock](https://testing.crconnect.uvadcos.io/pb/) - tool for building studies for testing.  
 [Study Dashboard](https://testing.crconnect.uvadcos.io/app/home) - where the Study Coordinator (or other personnel with permission) accesses all studies they are associated with. Select a study to see available forms and input information.  
 **Notifications:** check emails in `mailtrap`
-
-**Best Practices for testing** if a specific PB study setup triggers an error or bug, copy and paste / notate it somewhere in a comment within the ticket
+**Scenarios from PB** If applicable for the workflow, modify configuration of study in protocol builder mock to trigger alternate scenarios, and re-test
 
 **Bug Reporting**
-- Study setup from PB (copied and pasted)
-- Steps to reproduce / screenshots
-- Expected/Actual
+- Study setup from PB (copied and pasted) where you noticed the bug
+- Steps to reproduce and/or screenshots of error
 
 ### Accessing ZenHub
 
