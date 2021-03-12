@@ -7,8 +7,11 @@ This workflow does not rely on data from PB.
 This workflow does not have any CRC1 stats.
 
 ### Study Dashboard Menu Dependencies
-| State | Condition |
-|-------|-----------|
+|   State  | Condition |
+|----------|-----------|
+| required |           |
+| disabled |           |
+|  hidden  |           |
 
 ### Workflow Description
 
