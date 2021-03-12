@@ -1,20 +1,22 @@
 Welcome to the cr-connect-configuration wiki!
 
-### Terms and Abbreviations
+## Terms and Abbreviations
 PB - Protocol Builder
 
-### Testing
+## Testing
 [BPMN Configurator](https://testing.crconnect.uvadcos.io/bpmn/home) - where the Configurator edits workflows.  
 [Protocol Builder Mock](https://testing.crconnect.uvadcos.io/pb/) - tool for building studies for testing.  
-[Study Dashboard](https://testing.crconnect.uvadcos.io/app/home) - where the Study Coordinator (or other personnel with permission) accesses all studies they are associated with. Select a study to see available forms and input information.  
-**Notifications:** check emails in `mailtrap`
-**Scenarios from PB** If applicable for the workflow, modify configuration of study in protocol builder mock to trigger alternate scenarios, and re-test
+[Main Dashboard](https://testing.crconnect.uvadcos.io/app/home) - where the Study Coordinator (or other personnel with permission) accesses all studies they are associated with. Select a study to see individual Study Dashboard.   
+**Notifications:** check emails in `mailtrap`.  
 
-**Bug Reporting**
+### Scenarios from PB
+If applicable for the workflow, modify configuration of study in protocol builder mock to trigger alternate scenarios, and test each one.
+
+### Bug Reporting
 - Study setup from PB (copied and pasted) where you noticed the bug
 - Steps to reproduce and/or screenshots of error
 
-### Accessing ZenHub
+## Accessing ZenHub
 
-### Editing and formatting a wiki
+## Editing and formatting a wiki
 [Basic markdown syntax](https://www.markdownguide.org/basic-syntax/)
