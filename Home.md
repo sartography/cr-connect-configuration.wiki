@@ -13,7 +13,7 @@ PB - Protocol Builder
 If applicable for the workflow, modify configuration of study in protocol builder mock to trigger alternate scenarios, and test each one.
 
 ### Bug Reporting
-- Study setup from PB (copied and pasted) where you noticed the bug
+- Study setup from PB (copied and pasted) in use when you noticed the bug
 - Steps to reproduce and/or screenshots of error
 
 ## Accessing ZenHub
