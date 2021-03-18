@@ -3,7 +3,7 @@
 <ul>
 <li>From PB</li>
 <ul>
-<li>Protocol Builder Data</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Personnel">Personnel</a></li>
 <li>Documents & Approvals</li>
 <li>IDE Supplement Info</li>
