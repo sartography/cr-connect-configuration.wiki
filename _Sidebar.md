@@ -14,7 +14,7 @@
 <li>Core Info</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Core-Info-WorkflowCore Info Workflow"></li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Core-Info-Workflow">Core Info Workflow</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li>Non-UVA Institutional Approval</li>
 <li>Informational</li>
