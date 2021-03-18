@@ -6,7 +6,7 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Personnel">Personnel</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Documents-&-Approvals">Documents & Approvals</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info>"IDE Supplement Info</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">IDE Supplement Info</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IND">IND Info</a></li>
 </ul>
 </ul>
