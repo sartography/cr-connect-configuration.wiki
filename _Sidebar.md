@@ -1,7 +1,7 @@
 <a href="https://github.com/sartography/cr-connect-configuration/wiki">Home</a>
 
 <ul>
-<li>From PB</li>
+<li>Review Status</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Personnel">Personnel</a></li>
@@ -11,7 +11,7 @@
 </ul>
 </ul>
 <ul>
-<li>Core Info</li>
+<li>Enter Study Info</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Core-Info-Workflow">Core Info Workflow</li>
@@ -22,7 +22,7 @@
 </ul>
 </ul>
 <ul>
-<li>Finance</li>
+<li>Enter Finance Info</li>
 <ul>
 <li>Non-Funded Agreement</li>
 <li>GPR Submission</li>
