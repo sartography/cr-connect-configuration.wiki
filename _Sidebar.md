@@ -13,7 +13,6 @@
 <ul>
 <li>Enter Study Info</li>
 <ul>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Core-Info-Workflow">Core Info Workflow</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Non-UVA-Institutional-Approval">Non-UVA Institutional Approval</li>
@@ -37,6 +36,9 @@
 <ul>
 <li>Upload Documents and Info</li>
 <ul>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol</li>
+</ul>
+</ul>
 <ul>
 <li>Request Approvals and Reviews</li>
 <ul>
