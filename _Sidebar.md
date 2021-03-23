@@ -35,7 +35,10 @@
 </ul>
 </ul>
 <ul>
-<li>Approval</li>
+<li>Upload Documents and Info</li>
+<ul>
+<ul>
+<li>Request Approvals and Reviews</li>
 <ul>
 <li>Conflict of Interest Committee</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
