@@ -42,7 +42,7 @@
 <li>Conflict of Interest Committee</li>
 <li>FDA Certificate of Confidentiality</li>
 <li>IBC Number</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">Investigational Device Exemption(IDE)</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">Investigational Device Exemption (IDE)</li>
 <li>IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
 <li>New Medical Device Questions</li>
 <li>Non-UVA Institutional Approval</li>
