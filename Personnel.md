@@ -4,6 +4,10 @@
   - Should have full access to the study in CRC2
   - Should receive email notifications
 - The Coordinator should be able to confirm that the Department Chair's department is the Responsible Organization for the study and if not, either change the Department Chair to the Chair of the correct department or correct the incorrect School and/or Department.
+- The Coordinator will have the capability of running the workflow successive times to either change previously set access and email notifications settings or to update personnel changes made in PB/
+  - If the Principal Investigator changes, all completed workflows and documents will be available for editing.
+  - If the Department Chair changes, the Department Chair Approval workflow will be available for editing.
+    - _NOTE: Dept Chair and IA approvals are sent to the IRB-HSR together when the PI signs the IA.  The design should account for when only the Dept Chair changes after the previous Dept Chair approval was sent to the IRB-HSR._
 
 ### Protocol Builder Interface
 This workflow pulls all personnel information from PB using study_info('investigators'). 
