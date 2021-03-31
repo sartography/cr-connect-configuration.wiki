@@ -4,7 +4,7 @@ Welcome to the cr-connect-configuration wiki!
 PB - Protocol Builder
 
 ## Testing
-[ZenHub Board](https://app.zenhub.com/workspaces/crc2-configuration-603ecf9d8b3bed001267f633/board?repos=344258164)
+[ZenHub Board](https://app.zenhub.com/workspaces/crc2-configuration-603ecf9d8b3bed001267f633/board?repos=344258164) - where we'll track each workflow through the sign-off process   
 [BPMN Configurator](https://testing.crconnect.uvadcos.io/bpmn/home) - where the Configurator edits workflows.  
 [Protocol Builder Mock](https://testing.crconnect.uvadcos.io/pb/) - tool for building studies for testing.  
 [Main Dashboard](https://testing.crconnect.uvadcos.io/app/home) - where the Study Coordinator (or other personnel with permission) accesses all studies they are associated with. Select a study to see individual Study Dashboard.   
