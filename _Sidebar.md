@@ -22,7 +22,7 @@
 <ul>
 <li>Enter Finance Info</li>
 <ul>
-<li>Billing Coverage Analysis (BCA)</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Billing-Coverage-Analysis-(BCA)">Billing Coverage Analysis (BCA)</li>
 <li>Budget</li>
 <li>Contract</li>
 <li>External Funding</li>
