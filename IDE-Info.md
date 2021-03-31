@@ -4,7 +4,7 @@
 - If the Holder is not available in PB, CRC2 will allow the Coordinator to...
   - Select from UVA LDAP entries if the Holder is a UVA PI
   - Enter as free text if Holder is not a UVA PI or the UVA PI was not found in LDAP
-- If applicable, the IND Holder Type will be specified as:
+- If applicable, the IDE Holder Type will be specified as:
   - Industry
   - UVA PI
   - Other PI
