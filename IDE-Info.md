@@ -1,6 +1,6 @@
 ### Business Requirements
 - If a study has an Investigational Device Exemption, the Coordinator will provide the IDE number in PB, if available.
-- If the Holder is available in the PB, the coordinator will include them there as a Sponsor and made available in CRC2 to select.
+- If the Holder is available in the PB, the coordinator will include them there as a Sponsor so they will be available in CRC2 to select.
 - If the Holder is not available in PB, CRC2 will allow the Coordinator to...
   - Select from UVA LDAP entries if the Holder is a UVA PI
   - Enter as free text if Holder is not a UVA PI or the UVA PI was not found in LDAP
@@ -14,10 +14,10 @@
   - IDE Exempt
   - N/A
 - The Coordinator will provide the device name, if available.
-- The IND numbers are not always available during the initial completion of the PB, and do not need to be available for the IRB pre-review, but must be available at the time of final submission to the IRB unless the study is exempt. In a scenario where the submission was accepted with one or more missing IND #s IRB personnel will enter them as received in their system and updating PB/CRC2 is not required.
+- The IDE number are not always available during the initial completion of the PB, and does not need to be available for the IRB pre-review, but must be available at the time of final submission to the IRB unless the study is exempt or special cases where the study is not exempt but no number exists. In a scenario where the submission was accepted with the IDE # missing, IRB personnel will enter them as received in their system and updating PB/CRC2 is not required.
 
 ### Protocol Builder Interface
-If Coordinators specify in PB an Investigational New Drug is used in the study, the IRB API Details variable IS_IND is set to 1 (true). If true, PB provides fields to enter up to three IND #s, if they are available, in the IRB API Details variables IND_1, IND_2 and IND_3.  The Coordinator is also asked if the drug was developed at UVA, and if so, the IRB API Details variable IS_UVA_IND is set to 1 (true).
+If Coordinators specify in PB an Investigational Device Exemption is used in the study, the IRB API Details variable IS_IND is set to 1 (true). If true, PB provides fields to enter up to three IND #s, if they are available, in the IRB API Details variables IND_1, IND_2 and IND_3.  The Coordinator is also asked if the drug was developed at UVA, and if so, the IRB API Details variable IS_UVA_IND is set to 1 (true).
 
 The Coordinator should also enter in PB the Holder of each IND number as a Sponsor.   
 
@@ -27,8 +27,8 @@ No CRC1 stats were generated.
 ### Study Dashboard Menu Dependencies
 | State | Condition |
 |-------|-----------|
-| Required | IRB API Details variable IS_IND is 1 |
-| Hidden | IRB API Details variable IS_IND is 0 or Null |
+| Required | IRB API Details variable IS_IDE is 1 |
+| Hidden | IRB API Details variable IS_IDE is 0 or Null |
 
 ### Workflow Description
 In the _**Load IND Data**_ script task the variables IS_IND, IND_1, IND_2, IND_3 and IS_UVA_IND are pulled from the IRB API Details endpoint.  Additionally, the list of PB Sponsors is configured into enum dropdown format to be used for indicating the IND holder.
