@@ -21,8 +21,8 @@
     - Subsequent uploads will replace the previous copy
   - If a Reliance Agreement is required, as indicated by the presence of the _IRB Reliance Agreement Request Form- IRB-HSR Not IRB of Record_ document on the PB coversheet
     - Each study will have only one final _IRB Reliance Agreement Request Form- IRB-HSR Not IRB of Record_ uploaded
-    - When sent to the IRB, it will be placed in the _Non-UVAIRB<>Reliance Agreement Request Form_ bucket
-    - Subsequent uploads will replace the previous copy
+      - When sent to the IRB, it will be placed in the _Non-UVAIRB<>Reliance Agreement Request Form_ bucket
+      - Subsequent uploads will replace the previous copy
 ### Protocol Builder Interface
 This workflow does not rely on data from PB. 
 
