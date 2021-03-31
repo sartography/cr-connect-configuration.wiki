@@ -37,7 +37,7 @@
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol et al</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
-<li>ClinicalTrials.gov</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ClinicalTrials-gov">ClinicalTrials.gov</li>
 <li>Contracts</li>
 <li>Conflict of Interest Committee</li>
 <li>FDA Certificate of Confidentiality</li>
