@@ -35,7 +35,7 @@
 <ul>
 <li>Upload Documents and Data</li>
 <ul>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol et al</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li>ClinicalTrials.gov</li>
 <li>Contracts</li>
