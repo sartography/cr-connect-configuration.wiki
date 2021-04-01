@@ -73,7 +73,7 @@ The following documents are uploaded in this workflow:
 | Document Name | IRB Online Bucket |
 |---------------|-------------------|
 | Protocol | Study<>Protocol<>Document |
-| <td colspan=1>If UVA-HSR is the IRB of record
+ <td colspan=1>If UVA-HSR is the IRB of record
 | Protocol Coversheet | Study<>Coversheet |
 | Application | Study<>Application<>Document |
 | <td colspan=1>If UVA-HSR is not the IRB of record
