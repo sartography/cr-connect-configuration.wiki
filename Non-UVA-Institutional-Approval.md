@@ -1,3 +1,0 @@
-Letter of approval from the institution of a non-UVA site.
-
-More coming soon...
