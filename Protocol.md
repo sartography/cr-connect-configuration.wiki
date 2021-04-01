@@ -71,8 +71,7 @@ The workflow next encounters the _Is a Reliance Agreement required?_ Exclusive G
 ### Documents
 The following documents are uploaded in this workflow:
 <table>
-  <tr><td>Document Name</td><td>IRB Online Bucket</td></tr>
-  <tr><td>---------------</td><td>-------------------</td></tr>
+  <tr><th>Document Name</th><th>IRB Online Bucket</th></tr>
   <tr><td>Protocol</td><td>Study<>Protocol<>Document</td></tr>
   <tr><th colspan=2>If UVA-HSR is the IRB of record</th></tr>
   <tr><td>Protocol Coversheet</td><td>Study<>Coversheet</td></tr>
@@ -83,12 +82,4 @@ The following documents are uploaded in this workflow:
   <tr><td>Approval</td><td>Non-UVA IRB<>Approval New Protocol Non-UVA IRB</td></tr>
   <tr><th colspan=2>If UVA-HSR is not the IRB of record and a Reliance agreement is required</th></tr>
   <tr><td>Reliance Agreement</td><td>Non-UVA IRB<>Reliance Agreement Request Form</td></tr>
-</table>
-
-<table>
-  <tr><th colspan=2>Logical Operators</th></tr>
-  <tr><td>&&</td><td>Logical and</td></tr>
-  <tr><td>||</td><td>Logical or</td></tr>
-  <tr><td>!</td><td>Logical not</td></tr>
-  <tr><td>? :</td><td>Logical ternary</td></tr>
 </table>
