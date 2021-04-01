@@ -45,7 +45,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">Investigational Device Exemption (IDE)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IRB-Reliance-Agreement-Request-Form:-Non-UVA-IRB-as-IRB-of-Record">IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device-Questions">New Medical Device Questions</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Non-UVA-Institutional-Approval">Non-UVA Institutional Approval</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Radioactive-Drug-Research-Committee-(RDRC)">Radioactive Drug Research Committee (RDRC)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Standard-Radiation-Language">RSC/HIRE Standard Radiation Language</li>
 </ul>
