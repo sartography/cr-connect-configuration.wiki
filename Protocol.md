@@ -71,15 +71,16 @@ The workflow next encounters the _Is a Reliance Agreement required?_ Exclusive G
 ### Documents
 The following documents are uploaded in this workflow:
 <table>
-  <tr><th>Document Name</th><th>IRB Online Bucket</th></tr>
-  <tr><td>Protocol</td><td>Study<>Protocol<>Document</td></tr>
-  <tr><th colspan=2>If UVA-HSR is the IRB of record</th></tr>
-  <tr><td>Protocol Coversheet</td><td>Study<>Coversheet</td></tr>
-  <tr><td>Application</td><td>Study<>Application<>Document</td></tr>
-  <tr><th colspan=2>If UVA-HSR is not the IRB of record</th></tr>
-  <tr><td>Protocol Coversheet</td><td>Non-UVA IRB<>Study Protocol Coversheet</td></tr>
-  <tr><td>Application</td><td>Non-UVA IRB<>Application</td></tr>
-  <tr><td>Approval</td><td>Non-UVA IRB<>Approval New Protocol Non-UVA IRB</td></tr>
-  <tr><th colspan=2>If UVA-HSR is not the IRB of record and a Reliance agreement is required</th></tr>
-  <tr><td>Reliance Agreement</td><td>Non-UVA IRB<>Reliance Agreement Request Form</td></tr>
+  <tr><th rowspan=2>Document Name</th><th colspan=3>IRB Online Bucket</th></tr>
+  <tr><td>Category 1</td><td>Category 2</td><td>Category 3</td></tr>
+  <tr><td>Protocol</td><td>Study</td><td>Protocol</td><td>Document</td></tr>
+  <tr><th colspan=4>If UVA-HSR is the IRB of record</th></tr>
+  <tr><td>Protocol Coversheet</td><td>Study</td>Coversheet</td><td></td></tr>
+  <tr><td>Application</td><td>Study</td><td>Application</td><td>Document</td></tr>
+  <tr><th colspan=4>If UVA-HSR is not the IRB of record</th></tr>
+  <tr><td>Protocol Coversheet</td><td>Non-UVA IRB</td><td>Study Protocol Coversheet</td><td></td></tr>
+  <tr><td>Application</td><td>Non-UVA IRB</td><td>Application</td><td></td></tr>
+  <tr><td>Approval</td><td>Non-UVA IRB</td><td>Approval New Protocol Non-UVA IRB</td><td></td></tr>
+  <tr><th colspan=4>If UVA-HSR is not the IRB of record and a Reliance agreement is required</th></tr>
+  <tr><td>Reliance Agreement</td><td>Non-UVA IRB</td><td>Reliance Agreement Request Form</td><td></td></tr>
 </table>
