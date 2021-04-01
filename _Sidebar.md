@@ -1,7 +1,7 @@
 <a href="https://github.com/sartography/cr-connect-configuration/wiki">Home</a>
 
 <ul>
-<li>Review Status</li>
+<li>Study Status</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Documents-&-Approvals">Documents & Approvals</li>
@@ -9,7 +9,7 @@
 </ul>
 </ul>
 <ul>
-<li>Enter Study Info</li>
+<li>Study Info</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Personnel">Personnel</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Core-Info-Workflow">Core Info Workflow</li>
@@ -20,7 +20,7 @@
 </ul>
 </ul>
 <ul>
-<li>Enter Finance Info</li>
+<li>Finance Info & Documents</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Billing-Coverage-Analysis-(BCA)">Billing Coverage Analysis (BCA)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Budget">Budget</li>
@@ -33,7 +33,7 @@
 </ul>
 </ul>
 <ul>
-<li>Upload Documents and Data</li>
+<li>Documents for IRB</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol et al</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
@@ -50,7 +50,7 @@
 </ul>
 </ul>
 <ul>
-<li>Request Approvals and Reviews</li>
+<li>Approvals & Reviews</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ESCRO-Outcome">ESCRO Outcome</li>
@@ -66,5 +66,3 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/SOM-CTO-Review-and-Outcome-(by-CTO)">SOM CTO Review and Outcome (by CTO)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
 </ul>
-
-
