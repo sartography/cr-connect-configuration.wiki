@@ -72,7 +72,7 @@ The workflow next encounters the _Is a Reliance Agreement required?_ Exclusive G
 The following documents are uploaded in this workflow:
 <table>
   <tr><th rowspan=2>Document Name</th><th colspan=3>IRB Online Bucket</th></tr>
-  <tr><td>Category 1</td><td>Category 2</td><td>Category 3</td></tr>
+  <tr><th>Category 1</th><th>Category 2</th><th>Category 3</th></tr>
   <tr><td>Protocol</td><td>Study</td><td>Protocol</td><td>Document</td></tr>
   <tr><th colspan=4>If UVA-HSR is the IRB of record</th></tr>
   <tr><td>Protocol Coversheet</td><td>Study</td>Coversheet</td><td></td></tr>
