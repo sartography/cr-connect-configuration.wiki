@@ -82,3 +82,11 @@ The following documents are uploaded in this workflow:
 | Approval | Non-UVA IRB<>Approval New Protocol Non-UVA IRB |
 | If UVA-HSR is not the IRB of record and a Reliance agreement is required ||
 | Reliance Agreement | Non-UVA IRB<>Reliance Agreement Request Form |
+
+<table>
+  <tr><th colspan=2>Logical Operators</th></tr>
+  <tr><td>&&</td><td>Logical and</td></tr>
+  <tr><td>||</td><td>Logical or</td></tr>
+  <tr><td>!</td><td>Logical not</td></tr>
+  <tr><td>? :</td><td>Logical ternary</td></tr>
+</table>
