@@ -69,7 +69,7 @@ The workflow next encounters the _Is a Reliance Agreement required?_ Exclusive G
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/92f58692-f54f-408a-89e8-1f84a07c68e6)
 
 ### Documents
-The following documents are uploaded in this workflow:
+The following documents are uploaded to the indicated IRB Online buckets in this workflow:
 <table>
   <tr><th rowspan=2>Document Name</th><th colspan=3>IRB Online Bucket</th></tr>
   <tr><th>Category 1</th><th>Category 2</th><th>Category 3</th></tr>
