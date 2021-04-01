@@ -32,6 +32,8 @@ This workflow rely on PB coversheet displaying or not displaying the following d
 - _IRB Reliance Agreement Request Form - IRB-HSR Not IRB of Record_
   - If on the PB Coversheet, indicates that an _IRB Reliance Agreement Request Form - IRB-HSR Not IRB of Record_ is required.
   - If not on the PB Coversheet, indicates that an _IRB Reliance Agreement Request Form - IRB-HSR Not IRB of Record_ is not required.
+The PB questions, details/target_column and documents/auxiliary_doc associated with this interface are:
+![IRB of Record.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/03781d34-d3fe-43c0-8b98-c091395d19e6)
 
 ### CRC1 Stats
 This workflow does not have any CRC1 stats.
@@ -42,7 +44,7 @@ This workflow does not have any CRC1 stats.
 | required | Always    |
 
 ### Workflow Description
-The workflow allows the Coordinator to upload a single file.
+The workflow starts by executing the _**Load Data**- Script Talks which executes the study_info('documents') IRB API call to determine the state of PB Coversheet documents.  If _Non UVA IRB Approval - Initial and Last Continuation_ is not required, the variable `isUVA_IRBofRec` is set to True.  If the document is required, `isUVA_IRBofRec` is set to False.  The status of   allows the Coordinator to upload a single file.
 
 ### Documents
-No documents are produced from this workflow.
+The following documents are uploaded in this workflow:
