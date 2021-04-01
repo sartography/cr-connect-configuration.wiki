@@ -58,9 +58,21 @@ The workflow starts by executing the _**Load Data**_ Script Task which executes 
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/71502eeb-8ae8-4c9a-b7b6-c097792c4909)
 
-The workflow next uses `isUVA_IRBofRec` to determine which flow to follow coming out of the _Is UVA IRB of record?_ Exclusive Gateway.  If `isUVA_IRBofRec` is True, the workflow continues on the lower flow to a Parallel Gateway encasing the _**Upload UVA Coversheet**_ User Task and _**Upload UVA Application**_ User Task.  The _**Upload UVA Coversheet**_ User Task allow the Coordinator to upload the Coversheet document to the _Study<>Coversheet_ IRB Online bucket or the Application document to the _Study<>Application<>Document_ IRB Online bucket. As each of these tasks are saved, the document appears in the Document Pane under the Study section.
+The workflow next uses `isUVA_IRBofRec` to determine which flow to follow coming out of the _Is UVA IRB of record?_ Exclusive Gateway.  If `isUVA_IRBofRec` is True, the workflow continues on the lower, default flow to a Parallel Gateway encasing the _**Upload UVA Coversheet**_ User Task and _**Upload UVA Application**_ User Task.  The _**Upload UVA Application**_ User Task will allow the Coordinator to select the appropriate Application type which are loaded from the IRB_HSR_Application_type.xls spreadsheet.  The _**Upload UVA Coversheet**_ User Task allows the Coordinator to upload the Coversheet document to the _Study<>Coversheet_ IRB Online bucket or the Application document to the _Study<>Application<>Document_ IRB Online bucket. As each of these tasks are saved, the document appears in the Document Pane under the Study section.  The workflow then ends.
 
-If `isUVA_IRBofRec` is False, the workflow continues to the upper flow to a Parallel Gateway encasing encasing the _**Upload non-UVA Coversheet**_ User Task, _**Upload non-UVA Application**_ User Task and _**Upload non-UVA Approval**_ User Task.  The _**Upload non-UVA Coversheet**_ User Task allow the Coordinator to upload the Coversheet document to the _Non-UVA IRB<>Study Protocol Coversheet_ IRB Online bucket or the Application document to the _Non-UVA IRB<>Application_ IRB Online bucket or the Approval document to the _Non-UVA IRB<>Approval New Protocol Non-UVA IRB_ IRB Online bucket. As each of these tasks are saved, the document appears in the Document Pane under the Study section.
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/1460ecd2-b594-414f-abf2-436539ef52c7)
+
+If `isUVA_IRBofRec` is False, the workflow continues to the upper flow to a Parallel Gateway encasing encasing the _**Upload non-UVA Coversheet**_ User Task, _**Upload non-UVA Application**_ User Task and _**Upload non-UVA Approval**_ User Task.  The _**Upload non-UVA Application**_ User Task sets the Application Task to: Non-UVA IRB Application.  The _**Upload non-UVA Coversheet**_ User Task allow the Coordinator to upload the Coversheet document to the _Non-UVA IRB<>Study Protocol Coversheet_ IRB Online bucket or the Application document to the _Non-UVA IRB<>Application_ IRB Online bucket or the Approval document to the _Non-UVA IRB<>Approval New Protocol Non-UVA IRB_ IRB Online bucket. As each of these tasks are saved, the document appears in the Document Pane under the Study section.  
+
+The workflow next encounters the _Is a Reliance Agreement required?_ Exclusive Gateway where the `isRelianceAgreement` variable is evaluated and if False, the workflow ends.  If True, the flow continues to the _Upload Upload IRB Reliance Agreement Request Form_ User Task where the Coordinator can upload the _IRB Reliance Agreement Request Form: Non – UVA IRB as IRB of Record_ to the _Non-UVA IRB<>Reliance Agreement Request Form_ IRB Online bucket.  Once saved, the workflow ends.
+
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/92f58692-f54f-408a-89e8-1f84a07c68e6)
 
 ### Documents
 The following documents are uploaded in this workflow:
+| Document Name | IRB Online Bucket |
+|---------------|-------------------|
+| Protocol | Study<>Protocol<>Document |
+| If UVA-HSR is the IRB of record |
+
+If UVA-HSR is not the IRB of record
