@@ -73,12 +73,12 @@ The following documents are uploaded in this workflow:
 | Document Name | IRB Online Bucket |
 |---------------|-------------------|
 | Protocol | Study<>Protocol<>Document |
-<td colspan=2>If UVA-HSR is the IRB of record
+| <td colspan=1>If UVA-HSR is the IRB of record
 | Protocol Coversheet | Study<>Coversheet |
 | Application | Study<>Application<>Document |
-<td colspan=2>If UVA-HSR is not the IRB of record
+| <td colspan=1>If UVA-HSR is not the IRB of record
 | Protocol Coversheet | Non-UVA IRB<>Study Protocol Coversheet |
 | Application | Non-UVA IRB<>Application |
 | Approval | Non-UVA IRB<>Approval New Protocol Non-UVA IRB |
-<td colspan=2>If UVA-HSR is not the IRB of record and a Reliance agreement is required
+| <td colspan=1>If UVA-HSR is not the IRB of record and a Reliance agreement is required
 | Reliance Agreement | Non-UVA IRB<>Reliance Agreement Request Form |
