@@ -47,7 +47,7 @@ If the study is not exempt and a holder name is needed, there is a section for e
 - Entered as text if not entered as PB Sponsor and holder type not UVA PI
 - Script tasks to configure the text entry user task, if needed, to mimic the enum format so the output is in a consistent format.
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/ac8fd34e-406a-44c0-a842-cb13d7995157)
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/353ee215-1343-4b05-92d7-9eda713e076b)
 
 ### Documents
 No documents are produced from this workflow. The CTO office enters the workflow and reviews by stepping through the forms.
