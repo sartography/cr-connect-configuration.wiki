@@ -11,7 +11,7 @@ This workflow does not have any CRC1 stats.
 
 ### Study Dashboard Menu Dependencies
 |   State  | Condition |
-|*--------*|*----------)|
+|:--------:|:----------:|
 | required | _IBC Number_ document on PB Cover Sheet |
 | hidden   | _IBC Number_ document not on PB Cover Sheet |
 
