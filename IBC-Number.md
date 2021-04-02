@@ -16,6 +16,9 @@ This workflow does not have any CRC1 stats.
 | hidden   | _IBC Number_ document not on PB Cover Sheet |
 
 ### Workflow Description
+Using the repeating section feature, the Coordinator is able to enter an IBC number for each applicable lab used by the study.
+
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/84645518-4fe5-409e-9340-dd4b668e1da8)
 
 ### Documents
 No documents are produced from this workflow.
