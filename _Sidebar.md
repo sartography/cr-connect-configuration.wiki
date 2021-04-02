@@ -16,7 +16,7 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Finance">Finance</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ClinicalTrials-gov">ClinicalTrials.gov</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IBC-Number">IBC Number</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Non-UVA-Institutional-Approval">Non-UVA Institutional Approval</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">Investigational Device Exemption (IDE)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IND">Investigational New Drug (IND)</a></li>
 </li>
 </ul>
@@ -42,7 +42,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Conflict-of-Interest-Committee">Conflict of Interest Committee</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">Investigational Device Exemption (IDE)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IRB-Reliance-Agreement-Request-Form:-Non-UVA-IRB-as-IRB-of-Record">IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device-Questions">New Medical Device Questions</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Radioactive-Drug-Research-Committee-(RDRC)">Radioactive Drug Research Committee (RDRC)</li>
