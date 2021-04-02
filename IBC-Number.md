@@ -7,7 +7,7 @@
 PB will display the document _IBC Number_ on the study coversheet if the lab(s) used in the study require an IBC Numbers.
 
 ### CRC1 Stats
-~24% (158/660) of studies require IBC Numbers since the beginning of 2020
+~24% (158/660) of studies require IBC Number since the beginning of 2020
 
 ### Study Dashboard Menu Dependencies
 |   State  | Condition |
