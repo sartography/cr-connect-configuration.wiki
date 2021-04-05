@@ -6,7 +6,7 @@
 This workflow relies on the presence of the _New Medical Device Form_ on the PB coversheet. 
 
 ### CRC1 Stats
-This workflow does not have any CRC1 stats.
+~9% (59/660) of studies require IBC Number since the beginning of 2020
 
 ### Study Dashboard Menu Dependencies
 |   State  | Condition |
