@@ -1,7 +1,7 @@
 ### Business Requirements
 - If applicable, the study must be registered with [ClinicalTrials.gov](https://register.clinicaltrials.gov/) prior to enrolling the first patient. Clinicaltrials.gov is a registry and results database of publicly and privately supported clinical studies.  Registration of "applicable clinical trials" is required by FDAAA 801, NIH policy, ICMJE and CMS. It is the responsibility of the "sponsor" to register all applicable clinical trials.
 - If applicable, the Coordinator will provide the study's Clinicaltrials.gov NCT number.
-- If applicable, the will provide the study's type, which will be picked from the following list:
+- If applicable, the Coordinator will provide the study's type, which will be picked from the following list:
   - Interventional
   - Observational
   - Observational - Patient Registry
