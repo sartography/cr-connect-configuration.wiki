@@ -5,7 +5,7 @@
 This workflow relies on the presence of the _RDRC Approval_ on the PB coversheet. 
 
 ### CRC1 Stats
-This workflow does not have any CRC1 stats.
+Only one study (of 660 total) require RDRC since the beginning of 2020
 
 ### Study Dashboard Menu Dependencies
 |   State  | Condition |
