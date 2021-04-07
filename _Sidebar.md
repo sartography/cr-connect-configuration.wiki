@@ -15,7 +15,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Core-Info-Workflow">Core Info Workflow</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Finance">Finance</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ClinicalTrials-gov">ClinicalTrials.gov</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IBC-Number">IBC Number</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">Investigational Device Exemption (IDE)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IND">Investigational New Drug (IND)</a></li>
 </li>
