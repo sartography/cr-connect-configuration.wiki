@@ -18,11 +18,6 @@
       - Full Board Application
     - When sent to the IRB, it will be placed in the _Study<>Application<>Document_ IRB Online bucket
     - Subsequent uploads will replace the previous copy.
-  - If one or more non-UVA Institutional Approvals are required, as indicated by the presence of the _IRB Approval or Letter of Approval from Administration: Study Conducted at non- UVA Facilities_ document on the PB coversheet.
-    - Each study will have only one final _IRB Approval or Letter of Approval from Administration: Study Conducted at non- UVA Facilities_ uploaded for each non-UVA facility used in the study.
-      - When sent to the IRB, it will be placed in the _Ancillary Document<>Non-UVA Institutional Approval_ bucket
-      - Multiple uploads should be allowed and file removal will be manual.
-
     
 - If UVA is **not** the IRB of record, as indicated by the presence of the _Non UVA IRB Approval - Initial and Last Continuation_ document on the PB Cover Sheet...
   - Each study will have only one final UVA IRB of record Coversheet uploaded
@@ -32,22 +27,13 @@
     - The Application Type should be set to: Non-UVA IRB Application
     - When sent to the IRB, it will be placed in the _Non-UVAIRB<>Application_ IRB Online bucket
     - Subsequent uploads will replace the previous copy.
-  - Each study will have only one final UVA IRB of record Non UVA IRB Approval - Initial and Last Continuation uploaded
-    - When sent to the IRB, it will be placed in the _Non-UVAIRB<>Continuation Approval Non-UVA IRB_ IRB Online bucket
-    - Subsequent uploads will replace the previous copy.
-  - If a Reliance Agreement is required, as indicated by the presence of the _IRB Reliance Agreement Request Form- IRB-HSR Not IRB of Record_ document on the PB coversheet
-    - Each study will have only one final _IRB Reliance Agreement Request Form- IRB-HSR Not IRB of Record_ uploaded
-      - When sent to the IRB, it will be placed in the _Non-UVAIRB<>Reliance Agreement Request Form_ bucket
-      - Subsequent uploads will replace the previous copy.
 
 ### Protocol Builder Interface
 This workflow rely on PB coversheet displaying or not displaying the following documents:
 - _Non UVA IRB Approval - Initial and Last Continuation_
   - If on the PB Coversheet, indicates that UVA-HSR is not the IRB of record
   - If not on the PB Coversheet, indicates that UVA-HSR is the IRB of record
-- _IRB Reliance Agreement Request Form - IRB-HSR Not IRB of Record_
-  - If on the PB Coversheet, indicates that an _IRB Reliance Agreement Request Form - IRB-HSR Not IRB of Record_ is required.
-  - If not on the PB Coversheet, indicates that an _IRB Reliance Agreement Request Form - IRB-HSR Not IRB of Record_ is not required.
+
 The PB questions, details/target_column and documents/auxiliary_doc associated with this interface are:
 ![IRB of Record.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/03781d34-d3fe-43c0-8b98-c091395d19e6)
 
