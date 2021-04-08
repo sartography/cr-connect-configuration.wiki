@@ -64,11 +64,10 @@ The following documents are uploaded to the indicated IRB Online buckets in this
   <tr><th>Category 1</th><th>Category 2</th><th>Category 3</th></tr>
   <tr><td>Protocol</td><td>Study</td><td>Protocol</td><td>Document</td></tr>
   <tr><th colspan=4>If UVA-HSR is the IRB of record</th></tr>
-  <tr><td>Protocol Coversheet</td><td>Study</td><td>Coversheet</td><td></td></tr>
   <tr><td>Application</td><td>Study</td><td>Application</td><td>Document</td></tr>
+  <tr><td>Protocol Coversheet</td><td>Study</td><td>Coversheet</td><td></td></tr>
 </tr>
   <tr><th colspan=4>If UVA-HSR is not the IRB of record</th></tr>
-  <tr><td>Protocol Coversheet</td><td>Non-UVA IRB</td><td>Study Protocol Coversheet</td><td></td></tr>
   <tr><td>Application</td><td>Non-UVA IRB</td><td>Application</td><td></td></tr>
-  <tr><td>Approval</td><td>Non-UVA IRB</td><td>Approval New Protocol Non-UVA IRB</td><td></td></tr>
+  <tr><td>Protocol Coversheet</td><td>Non-UVA IRB</td><td>Study Protocol Coversheet</td><td></td></tr>
 </table>
