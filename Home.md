@@ -19,3 +19,4 @@ If applicable for the workflow, modify configuration of study in protocol builde
 
 ## Editing and formatting a wiki
 [Basic markdown syntax](https://www.markdownguide.org/basic-syntax/)
+[Template](https://github.com/sartography/cr-connect-configuration/wiki/Template)
