@@ -1,4 +1,5 @@
 ### Business Requirements
+- One IDE with one Holder shall be required for a study when the IRB PB Coversheet requires an IDE.
 
 ### Protocol Builder Interface
 This workflow does not rely on data from PB. 
