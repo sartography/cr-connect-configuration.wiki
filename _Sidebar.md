@@ -1,4 +1,5 @@
 <a href="https://github.com/sartography/cr-connect-configuration/wiki">Home</a>
+<a href="https://github.com/sartography/cr-connect-configuration/wiki/Template">Template</a>
 
 <ul>
 <li>Study Status</li>
