@@ -23,7 +23,7 @@ This workflow does not have any CRC1 stats.
 The datastore dsCTG is set when the Coordinator answers the question "_Does study need to be registered at ClinicalTrials.gov_" in the Core Info workflow.  An answer of "Yes" sets dsCTG to "true" and an answer of "No" sets dsCTG to "false".
 
 ### Workflow Description
-When available, the ClinicalTrails.gov workflow allows the Coordinator to enter the study's NCT number obtained from the site and indicate the study type.
+When available, the ClinicalTrials.gov workflow allows the Coordinator to enter the study's NCT number obtained from the site and indicate the study type.
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/8167df78-f023-4367-b61b-d56a78f1f411)
 
