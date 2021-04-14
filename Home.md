@@ -1,4 +1,6 @@
-Welcome to the cr-connect-configuration wiki!
+Welcome to the cr-connect-configuration wiki! 
+
+You might also enjoy the [CR Connect Workflow-Configurator User Guide](https://github.com/sartography/cr-connect-bpmn/wiki/CR-Connect-Workflow-Configurator---User-Guide) and other related pages in our sister repo's wiki, [cr-connect-bpmn](https://github.com/sartography/cr-connect-bpmn/wiki).
 
 ## Terms and Abbreviations
 PB - Protocol Builder
