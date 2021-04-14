@@ -38,6 +38,17 @@
 <li>Documents for IRB</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol et al</li>
+<li>Coversheet Documents</li>
+<ul>
+<li>COI Management Plan</li>
+<li>Initial and Last Continuation</li>
+<li>CoC Application</li>
+<li>Investigator Brochure</li>
+<li>Standard Radiation Language</li>
+<li>Non-UVA Institutional Approval</li>
+<li>Package Inserts</li>
+<li>Reliance Agreement Request</li>
+</ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Conflict-of-Interest-Committee">Conflict of Interest Committee</li>
