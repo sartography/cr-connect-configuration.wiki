@@ -44,7 +44,7 @@
 <li>Initial and Last Continuation</li>
 <li>CoC Application</li>
 <li>Investigator Brochure</li>
-<li>Standard Radiation Language</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Standard-Radiation-Language">RSC/HIRE Standard Radiation Language</li>
 <li>Non-UVA Institutional Approval</li>
 <li>Package Inserts</li>
 <li>Reliance Agreement Request</li>
@@ -56,7 +56,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IRB-Reliance-Agreement-Request-Form:-Non-UVA-IRB-as-IRB-of-Record">IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device">New Medical Device</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Radioactive-Drug-Research-Committee-(RDRC)">Radioactive Drug Research Committee (RDRC)</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Standard-Radiation-Language">RSC/HIRE Standard Radiation Language</li>
 </ul>
 </ul>
 <ul>
