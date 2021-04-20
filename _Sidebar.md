@@ -16,7 +16,7 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Core-Info-Workflow">Core Info Workflow</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Finance">Finance</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ClinicalTrials-gov">ClinicalTrials.gov</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE-Supplement-Info">IDE</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDE">IDE</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IND">IND</a></li>
 </li>
 </ul>
