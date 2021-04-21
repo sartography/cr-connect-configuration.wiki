@@ -32,16 +32,16 @@ The _**Enter IDE Info**_ user task displays the IDE number, if available, and a 
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/dcb0947d-004a-48c4-9ab8-2d8a99879025)
 
-If the study is not exempt and a holder name is needed, there is a section for each IND to determine how that name will be provided:
+If a holder name is needed, the next section determines how that name will be provided and allows the Coordinator to provide it:
 - Selected from the list of sponsors pulled rom PB
-  - Option provided if the Coordinator indicated in the _**Confirm IND Status**_ user task that the holder was added as a PB Sponsor
+  - Option provided if the Coordinator indicated in the _**Enter IDE Info**_ user task that the holder was added as a PB Sponsor
   - The option to enter as text is provided if the Coordinator was mistaken and the holder was not found in the PB Sponsor list
 - Selected from UVA's LDAP registry if not entered as a PB Sponsor and holder type is UVA PI
   - The option to enter as text is provided if the Coordinator was not found in the UVA LDAP search
 - Entered as text if not entered as PB Sponsor and holder type not UVA PI
 - Script tasks to configure the text entry user task, if needed, to mimic the enum format so the output is in a consistent format.
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/5ca2b73e-4ead-4450-a3f4-9f09ee7d8da0)
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/6b0bbd22-63b0-4d3e-976e-a1a15c6cfd92)
 
 ### Documents
 No documents are produced from this workflow.
