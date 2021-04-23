@@ -3,8 +3,7 @@ This workflow relies on at least one of the following documents is on the PB Cov
 - New Medical Device 
 
 ### CRC1 Stats
-|          | In CRC1 |
-| Document |  Study  |
+| Document |  In CRC1<br>Study  |
 |----------|:-------:|
 | New Medical Device | 9% |
 
