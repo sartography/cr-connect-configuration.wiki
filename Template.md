@@ -13,5 +13,5 @@ This workflow does not have any CRC1 stats.
 
 ### Workflow Description
 
-### Documents
-No documents are produced from this workflow.
+### Generated Documents
+No documents are generated from this workflow.
