@@ -38,7 +38,7 @@
 <li>Documents for IRB</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol et al</li>
-<li>Coversheet Documents</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Coversheet-Documents">Coversheet Documents</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan">CoI Management Plan</li>
 <li>Initial and Last Continuation</li>
