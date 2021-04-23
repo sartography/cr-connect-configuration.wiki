@@ -3,7 +3,7 @@
 - The Coordinator will be able to upload one or more approved New Medical Device forms.
 
 ### Protocol Builder Interface
-This workflow relies on the presence of the _New Medical Device Form_ on the PB coversheet. 
+This workflow relies on the presence of the _New Medical Device Form_ document on the PB coversheet. 
 
 ### CRC1 Stats
 ~9% (59/660) of studies require IBC Number since the beginning of 2020
