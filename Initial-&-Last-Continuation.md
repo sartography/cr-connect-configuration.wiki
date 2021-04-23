@@ -12,5 +12,7 @@ The Coversheet Documents workflow starts by loading the IRB Documents. The **Ini
 
 The workflow then allows the Coordinator to upload the Non-UVA IRB Initial Approval of the New Protocol and/or the Non-UVA IRB Last Continuation Approval and provide the name of the Non-UVA IRB of Record.
 
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/0ca905d6-e7a6-4e0e-a39a-c1888d78328e)
+
 ### Generated Documents
 No documents are generated from this workflow.
