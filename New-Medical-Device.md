@@ -12,9 +12,11 @@ This workflow relies on the presence of the _New Medical Device Form_ document o
 This workflow is part of the Coversheet Documents workflow and will be required if the New Medical Device document is on the PB Coversheet.
 
 ### Workflow Description
-The workflow allows the Coordinator to upload one or more approved New Medical Device forms.
+The Coversheet Documents workflow starts by loading the IRB Documents. The **New Medical Device Form** workflow is one of the available options if the **New Medical Device Form** document is on the PB Coversheet and will follow the Yes flow arrow out of the _New Medical Device Form required?_ Exclusive Gateway. If the **New Medical Device** Form document is not on the PB Coversheet, the No flow arrow will be followed and the workflow will not be in shown as an option.
+
+The workflow then allows the Coordinator to upload one or more approved New Medical Device forms and any supporting documents.
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/0ad1b33a-8edc-4c38-8923-212a36142825)
 
-### Documents
-No documents are produced from this workflow.
+### Generated Documents
+No documents are generated from this workflow.
