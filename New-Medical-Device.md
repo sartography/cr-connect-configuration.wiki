@@ -14,7 +14,7 @@ This workflow is part of the Coversheet Documents workflow and will be required 
 ### Workflow Description
 The workflow allows the Coordinator to upload one or more approved New Medical Device forms.
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/3a70337b-98c1-41fd-a417-a0139e60aef6)
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/0ad1b33a-8edc-4c38-8923-212a36142825)
 
 ### Documents
 No documents are produced from this workflow.
