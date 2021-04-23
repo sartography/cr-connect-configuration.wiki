@@ -9,10 +9,7 @@ This workflow relies on the presence of the _New Medical Device Form_ on the PB 
 ~9% (59/660) of studies require IBC Number since the beginning of 2020
 
 ### Study Dashboard Menu Dependencies
-|   State  | Condition |
-|:--------:|:---------:|
-| required | _New Medical Device Form_ document on PB Coversheet |
-|  hidden  | _New Medical Device Form_ document not on PB Coversheet |
+This workflow is part of the Coversheet Documents workflow and will be required if the New Medical Device document is on the PB Coversheet.
 
 ### Workflow Description
 The workflow allows the Coordinator to upload one or more approved New Medical Device forms.
