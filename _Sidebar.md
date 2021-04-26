@@ -68,7 +68,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Investigational-Drug-Services">Investigational Drug Services</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Institutional-Biosafety-(IBC)-Outcome">Institutional Biosafety (IBC) Outcome</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Neonatal-ICU-Committee-(by-NICU)">Neonatal ICU Committee (by NICU)</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Non-UVA-IRB-Approval:-Initial-and-Last-Continuation">Non-UVA IRB Approval: Initial and Last Continuation</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Approval">RSC/HIRE Approval</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/SOM-CTO-Review-and-Outcome-(by-CTO)">SOM CTO Review and Outcome (by CTO)</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
