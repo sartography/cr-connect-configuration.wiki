@@ -9,15 +9,12 @@ This workflow relies on the presence of the _Certificate of Confidentiality Appl
 This workflow does not have any CRC1 stats.
 
 ### Study Dashboard Menu Dependencies
-|   State  | Condition |
-|:--------:|:---------:|
-| required | _Certificate of Confidentiality Application_ document on PB Coversheet |
-|  hidden  | _Certificate of Confidentiality Application_ document not on PB Coversheet |
+This workflow is part of the Coversheet Documents workflow and will be required if the _Certificate of Confidentiality Application_ document is on the PB Coversheet.
 
 ### Workflow Description
-The workflow allows the Coordinator to upload one or more FDA Certificate of Confidentiality applications.
+The workflow allows the Coordinator to upload one FDA Certificate of Confidentiality application.
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/ff275dc4-dabd-4b92-a220-ff498dbb975e)
 
-### Documents
-No documents are produced from this workflow.
+### Generated Documents
+No documents are generated from this workflow.
