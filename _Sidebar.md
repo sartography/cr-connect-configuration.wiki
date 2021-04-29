@@ -42,7 +42,7 @@
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan">COI Management Plan</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Initial-&-Last-Continuation">Initial and Last Continuation</li>
-<li>CoC Application</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
 <li>Investigator Brochure</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device">New Medical Device</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Radioactive-Drug-Research-Committee-(RDRC)">Radioactive Drug Research Committee (RDRC)</li>
@@ -53,7 +53,6 @@
 </ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
 </ul>
 </ul>
 <ul>
