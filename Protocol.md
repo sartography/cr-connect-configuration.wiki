@@ -57,17 +57,7 @@ If `isUVA_IRBofRec` is False, the workflow continues to the upper flow to a Para
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/dbaf3db4-9255-430e-bd71-709ee62f94a2)
 
-### Documents
-The following documents are uploaded to the indicated IRB Online buckets in this workflow:
-<table>
-  <tr><th rowspan=2>Document Name</th><th colspan=3>IRB Online Bucket</th></tr>
-  <tr><th>Category 1</th><th>Category 2</th><th>Category 3</th></tr>
-  <tr><td>Protocol</td><td>Study</td><td>Protocol</td><td>Document</td></tr>
-  <tr><th colspan=4>If UVA-HSR is the IRB of record</th></tr>
-  <tr><td>Application</td><td>Study</td><td>Application</td><td>Document</td></tr>
-  <tr><td>Protocol Coversheet</td><td>Study</td><td>Coversheet</td><td></td></tr>
-</tr>
-  <tr><th colspan=4>If UVA-HSR is not the IRB of record</th></tr>
-  <tr><td>Application</td><td>Non-UVA IRB</td><td>Application</td><td></td></tr>
-  <tr><td>Protocol Coversheet</td><td>Non-UVA IRB</td><td>Study Protocol Coversheet</td><td></td></tr>
-</table>
+The File Datastores mentioned above documented [here](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List#file-datastores).
+
+### Generated Documents
+No documents are generated in this workflow.
