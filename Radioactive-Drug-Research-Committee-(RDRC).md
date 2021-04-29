@@ -9,7 +9,7 @@ This workflow relies on the presence of the _RDRC Approval_ on the PB coversheet
 Only one study (of 660 total) require RDRC since the beginning of 2020
 
 ### Study Dashboard Menu Dependencies
-This workflow is part of the Coversheet Documents workflow and will be required if the RDRC Approval document is on the PB Coversheet.
+This workflow is part of the Coversheet Documents workflow and will be required if the _RDRC Approval_ document is on the PB Coversheet.
 
 ### Workflow Description
 The workflow allows the Coordinator to upload the Radioactive Drug Research Committee (RDRC) approval letter.
