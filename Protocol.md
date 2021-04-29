@@ -47,15 +47,21 @@ The workflow starts by executing the _**Load Data**_ Script Task which executes 
 
 The _**Upload Protocol**_ User Task is next executed which allows the Coordinator to upload a single Protocol document file which is placed in the _Study<>Protocol<>Document_ IRB Online bucket.  The Coordinator is also prompted to enter the Protocol version date and owner ID.  When saved, the Protocol document appears in the Document Pane under the Study section.
 
+The _Store Protocol MetaData_ script task then stores Protocol file metadata version data and owner ID in the file datastore for future reference.
+
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/27aeeddf-2b12-4873-839b-50cd4f48ef8e)
 
 The workflow next uses `isUVA_IRBofRec` to determine which flow to follow coming out of the _Is UVA IRB of record?_ Exclusive Gateway.  If `isUVA_IRBofRec` is True, the workflow continues on the lower, default flow to a Parallel Gateway encasing the _**Upload UVA Coversheet**_ User Task and _**Upload UVA Application**_ User Task.  The _**Upload UVA Application**_ User Task will allow the Coordinator to select the appropriate Application type which are loaded from the IRB_HSR_Application_type.xls spreadsheet.  The _**Upload UVA Coversheet**_ User Task allows the Coordinator to upload the Coversheet document to the _Study<>Coversheet_ IRB Online bucket or the Application document to the _Study<>Application<>Document_ IRB Online bucket. As each of these tasks are saved, the document appears in the Document Pane under the Study section and the workflow ends.
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/5dd5a49d-026f-4d68-80fc-f8a723ddb660)
+The _Store UVA Application MetaData_ script task then stores the Application file metadata for application type in the file datastore for future reference.
+
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/d32ab7b2-8f2a-454b-a77f-5f32fb3f89db)
 
 If `isUVA_IRBofRec` is False, the workflow continues to the upper flow to a Parallel Gateway encasing encasing the _**Upload non-UVA Coversheet**_ User Task, _**Upload non-UVA Application**_ User Task and _**Upload non-UVA Approval**_ User Task.  The _**Upload non-UVA Application**_ User Task sets the Application Task to: Non-UVA IRB Application.  The _**Upload non-UVA Coversheet**_ User Task allow the Coordinator to upload the Coversheet document to the _Non-UVA IRB<>Study Protocol Coversheet_ IRB Online bucket or the Application document to the _Non-UVA IRB<>Application_ IRB Online bucket or the Approval document to the _Non-UVA IRB<>Approval New Protocol Non-UVA IRB_ IRB Online bucket. As each of these tasks are saved, the documents appear in the Document Pane under the Non-UVA IRB section and the workflow ends.
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/d32ab7b2-8f2a-454b-a77f-5f32fb3f89db)
+The _Store Non UVA Application MetaData_ script task then stores the Application file metadata for application type in the file datastore for future reference.
+
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/5dd5a49d-026f-4d68-80fc-f8a723ddb660)
 
 The File Datastores mentioned above documented [here](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List#file-datastores).
 
