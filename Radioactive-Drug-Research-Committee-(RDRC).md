@@ -16,5 +16,5 @@ The workflow allows the Coordinator to upload the Radioactive Drug Research Comm
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/3534f94c-c0e0-41ba-8571-0f695902d212)
 
-### Documents
-No documents are produced from this workflow.
+### Generated Documents
+No documents are generated from this workflow.
