@@ -1,4 +1,5 @@
 ### Business Requirements
+- The Coordinator will be provided with instructions to go to the Radioactive Drug Research Committee [website](http://ehs.virginia.edu/Radiation-Safety-RDRC.html) and click on "RDRC's online application (log-in)" to start the RDRC application process.
 - The Coordinator will be able to upload the Radioactive Drug Research Committee (RDRC) approval letter.
 
 ### Protocol Builder Interface
@@ -13,7 +14,7 @@ This workflow is part of the Coversheet Documents workflow and will be required 
 ### Workflow Description
 The workflow allows the Coordinator to upload the Radioactive Drug Research Committee (RDRC) approval letter.
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/54c5d344-89b2-4028-bef4-262702be115c)
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/3534f94c-c0e0-41ba-8571-0f695902d212)
 
 ### Documents
 No documents are produced from this workflow.
