@@ -14,7 +14,7 @@ This workflow is part of the Coversheet Documents workflow and will be required 
 ### Workflow Description
 The workflow allows the Coordinator to upload one FDA Certificate of Confidentiality application.
 
-![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/ff275dc4-dabd-4b92-a220-ff498dbb975e)
+![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/643ab4d3-62e0-4684-9f0e-d91bb50352c6)
 
 ### Generated Documents
 No documents are generated from this workflow.
