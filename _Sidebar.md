@@ -31,10 +31,11 @@
 <li>UVA Compliance Reviews for IRB</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
+<li>Coversheet Approvals</li>
+<li>UVA Compliance Reviews</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ESCRO-Approval">ESCRO Approval</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GMEC-Outcome">GMEC Outcome</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GRIME-Outcome">GRIME Outcome</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GMEC-Outcome">GMEC Outcome</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDS-Waiver">IDS Waiver</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Investigational-Drug-Services">Investigational Drug Services</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Institutional-Biosafety-(IBC)-Outcome">Institutional Biosafety (IBC) Outcome</li>
@@ -69,5 +70,6 @@
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Documents-&-Approvals">Documents & Approvals</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
 </ul>
 </ul>
