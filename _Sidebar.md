@@ -28,6 +28,22 @@
 </ul>
 </ul>
 <ul>
+<li>UVA Compliance Reviews for IRB</li>
+<ul>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ESCRO-Approval">ESCRO Approval</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GMEC-Outcome">GMEC Outcome</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GRIME-Outcome">GRIME Outcome</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDS-Waiver">IDS Waiver</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Investigational-Drug-Services">Investigational Drug Services</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Institutional-Biosafety-(IBC)-Outcome">Institutional Biosafety (IBC) Outcome</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Neonatal-ICU-Committee-(by-NICU)">Neonatal ICU Committee (by NICU)</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/SOM-CTO-Review-and-Outcome-(by-CTO)">SOM CTO Review and Outcome (by CTO)</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
+</ul>
+</ul>
+<ul>
 <li>Documents for IRB</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol">Protocol et al</li>
@@ -47,21 +63,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
 </ul>
-</ul>
-<ul>
-<li>Approvals & Reviews</li>
-<ul>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ESCRO-Approval">ESCRO Approval</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GMEC-Outcome">GMEC Outcome</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GRIME-Outcome">GRIME Outcome</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IDS-Waiver">IDS Waiver</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Investigational-Drug-Services">Investigational Drug Services</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Institutional-Biosafety-(IBC)-Outcome">Institutional Biosafety (IBC) Outcome</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Neonatal-ICU-Committee-(by-NICU)">Neonatal ICU Committee (by NICU)</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/SOM-CTO-Review-and-Outcome-(by-CTO)">SOM CTO Review and Outcome (by CTO)</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
 </ul>
 <ul>
 <li>Unsorted</li>
