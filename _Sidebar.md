@@ -40,8 +40,9 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Investigational-Drug-Services">Investigational Drug Services</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Institutional-Biosafety-(IBC)-Outcome">Institutional Biosafety (IBC) Outcome</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Neonatal-ICU-Committee-(by-NICU)">Neonatal ICU Committee (by NICU)</li>
+<li>Non-UVA Institutional Approval: Initial and Last Continuation</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Standard-Radiation-Language">RSC/HIRE Standard Radiation Language</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/SOM-CTO-Review-and-Outcome-(by-CTO)">SOM CTO Review and Outcome (by CTO)</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
 </ul>
 </ul>
 <ul>
@@ -56,8 +57,6 @@
 <li>Investigator Brochure</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device">New Medical Device</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Radioactive-Drug-Research-Committee-(RDRC)">Radioactive Drug Research Committee (RDRC)</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Standard-Radiation-Language">RSC/HIRE Standard Radiation Language</li>
-<li>Non-UVA Institutional Approval</li>
 <li>Package Inserts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IRB-Reliance-Agreement-Request-Form:-Non-UVA-IRB-as-IRB-of-Record">IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
 </ul>
@@ -71,5 +70,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Documents-&-Approvals">Documents & Approvals</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
 </ul>
 </ul>
