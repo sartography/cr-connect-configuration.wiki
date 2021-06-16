@@ -31,7 +31,7 @@
 <li>UVA Compliance Reviews for IRB</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
-<li>Coversheet Approvals</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Coversheet-Approvals">Coversheet Approvals</li>
 <li>UVA Compliance Reviews</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ESCRO-Approval">ESCRO Approval</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GRIME-Outcome">GRIME Outcome</li>
@@ -67,7 +67,6 @@
 <li>Unsorted</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Documents-&-Approvals">Documents & Approvals</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
 </ul>
