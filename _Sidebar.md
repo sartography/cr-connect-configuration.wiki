@@ -40,7 +40,7 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Investigational-Drug-Services">Investigational Drug Services</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Institutional-Biosafety-(IBC)-Outcome">Institutional Biosafety (IBC) Outcome</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Neonatal-ICU-Committee-(by-NICU)">Neonatal ICU Committee (by NICU)</li>
-<li>Non-UVA Institutional Approval: Initial and Last Continuation</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Initial-&-Last-Continuation">Non-UVA Institutional Approval: Initial and Last Continuation</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Standard-Radiation-Language">RSC/HIRE Standard Radiation Language</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/SOM-CTO-Review-and-Outcome-(by-CTO)">SOM CTO Review and Outcome (by CTO)</li>
 </ul>
@@ -52,7 +52,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Coversheet-Documents">Coversheet Documents</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan">COI Management Plan</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Initial-&-Last-Continuation">Initial and Last Continuation</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
 <li>Investigator Brochure</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device">New Medical Device</li>
