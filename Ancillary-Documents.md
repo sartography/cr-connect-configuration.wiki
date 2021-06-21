@@ -1,0 +1,1 @@
+Includes [HIRE/RSC Standard Radiation Language](https://github.com/sartography/cr-connect-configuration/wiki/RSC-HIRE-Standard-Radiation-Language), [FDA Certificate of Confidentiality](https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality), Non-UVA Institutional Approval, Model Consent Document, and Optional Ancillary Documents.
