@@ -61,7 +61,7 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
 </ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Non-UVA-IRB">Non UVA IRB</li>
-<li>Other Documents</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Other-Documents">Other Documents</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
 </ul>
 </ul>
