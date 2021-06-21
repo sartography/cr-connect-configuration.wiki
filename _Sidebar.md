@@ -50,7 +50,10 @@
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Application-and-Coversheet">Protocol Application and Coversheet</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
-<li>Study Documents</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Study-Documents">Study Documents</li>
+<ul>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan">COI Management Plan</li>
+</ul>
 <li>Consent Documents</li>
 <li>Drug/Device Documents</li>
 <li>Ancillary Documents</li>
@@ -67,7 +70,6 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Coversheet-Documents">Coversheet Documents</li>
 <ul>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan">COI Management Plan</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
 <li>Investigator Brochure</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device">New Medical Device</li>
