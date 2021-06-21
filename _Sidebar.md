@@ -32,7 +32,7 @@
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Department-Chair-Approval">Department Chair Approval</a></li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Coversheet-Approvals">Coversheet Approvals</li>
-<li>UVA Compliance Reviews</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/UVA-Compliance-Reviews">UVA Compliance Reviews</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/ESCRO-Approval">ESCRO Approval</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GRIME-Outcome">GRIME Outcome</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/GMEC-Outcome">GMEC Outcome</li>
