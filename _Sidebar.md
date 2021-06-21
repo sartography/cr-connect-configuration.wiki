@@ -52,7 +52,7 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
 <li>Study Documents</li>
 <li>Consent Documents</li>
-<li>Drug/Device Documents/li>
+<li>Drug/Device Documents</li>
 <li>Ancillary Documents</li>
 <li>Non UVA IRB</li>
 <li>Other Documents</li>
