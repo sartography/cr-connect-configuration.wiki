@@ -54,9 +54,12 @@
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan">COI Management Plan</li>
 </ul>
-<li>Consent Documents</li>
-<li>Drug/Device Documents</li>
-<li>Ancillary Documents</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Consent-Documents">Consent Documents</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Drug-Device-Documents">Drug/Device Documents</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Ancillary-Documents">Ancillary Documents</li>
+<ul>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
+</ul>
 <li>Non UVA IRB</li>
 <li>Other Documents</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
@@ -70,11 +73,8 @@
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Coversheet-Documents">Coversheet Documents</li>
 <ul>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FDA-Certificate-of-Confidentiality">FDA Certificate of Confidentiality</li>
-<li>Investigator Brochure</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/New-Medical-Device">New Medical Device</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Radioactive-Drug-Research-Committee-(RDRC)">Radioactive Drug Research Committee (RDRC)</li>
-<li>Package Inserts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IRB-Reliance-Agreement-Request-Form:-Non-UVA-IRB-as-IRB-of-Record">IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
 </ul>
 </ul>
