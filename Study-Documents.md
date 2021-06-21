@@ -1,0 +1,1 @@
+Includes [COI Management Plan](https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan) and "As Applicable Study Documents"
