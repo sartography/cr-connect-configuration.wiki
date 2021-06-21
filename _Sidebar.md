@@ -49,6 +49,22 @@
 <li>Documents for IRB</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Application-and-Coversheet">Protocol Application and Coversheet</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
+<li>Study Documents</li>
+<li>Consent Documents</li>
+<li>Drug/Device Documents/li>
+<li>Ancillary Documents</li>
+<li>Non UVA IRB</li>
+<li>Other Documents</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
+</ul>
+</ul>
+<ul>
+<li>Unsorted</li>
+<ul>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
+<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Coversheet-Documents">Coversheet Documents</li>
 <ul>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/CoI-Management-Plan">COI Management Plan</li>
@@ -59,15 +75,5 @@
 <li>Package Inserts</li>
 <li><a href="https://github.com/sartography/cr-connect-configuration/wiki/IRB-Reliance-Agreement-Request-Form:-Non-UVA-IRB-as-IRB-of-Record">IRB Reliance Agreement Request Form: Non-UVA IRB as IRB of Record</li>
 </ul>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Data-Security-Plan">Data Security Plan</a></li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Contracts">Contracts</li>
-</ul>
-</ul>
-<ul>
-<li>Unsorted</li>
-<ul>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Protocol-Builder-Data">Protocol Builder Data</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/FERPA-SBS-Outcome">FERPA/SBS Outcome</li>
-<li><a href="https://github.com/sartography/cr-connect-configuration/wiki/Reviewing-IRB-Approval-to-add-UVA-as-Relying-Site">Reviewing IRB Approval to add UVA as Relying Site THIS IS AFTER PRE-REVIEW</li>
 </ul>
 </ul>
