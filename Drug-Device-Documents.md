@@ -13,13 +13,17 @@ This workflow does not have any CRC1 stats.
 ### Workflow Description
 This workflow allows the Coordinator to upload Package Inserts documents and/or Investigator Brochure documents, if either or both are required, and As Applicable Drug/Device Documents.  
 
-The workflow begins with the _Load Data_ Script Task which starts by retrieving documents from the study_info API.  Next it checks to see if UVA is the IRB of record by determining if the _Non UVA IRB - Initial and Last Continuation_ document is required or not.  The Package Inserts and Investigator Brochure documents are next checked to see if either or both of them are required.  The script next cycles through the previously retrieved documents for any that have been designated in irb_documents.xlsx to be part of the _Drug Device Documents_ workflow.  Several actions are or each document tagged with that workflow:
+The workflow begins with the _Load Data_ Script Task which starts by retrieving documents from the study_info API.  Next it checks to see if UVA is the IRB of record by determining if the _Non UVA IRB - Initial and Last Continuation_ document is required or not.  The Package Inserts and Investigator Brochure documents are next checked to see if either or both of them are required and the boolean variables _isPackageInsert_ and _isInvestBrochure_, respectively, are set accordingly.  The script next cycles through the previously retrieved documents for any that have been designated in irb_documents.xlsx to be part of the _Drug Device Documents_ workflow.  Several actions are done for each document tagged with that workflow, which are:
 - Build a label for each document type with includes a lock icon at the beginning based on the data configuration for that document in irb_documents.xlsx.
-- Sets a data variable for each document as True if it is locked on IRB PreReview submission, False if not.
-- Sets a data variable for each document as True if it will included in the zip file of documents sent to the IRB for PreReview submission, False if not.
+- Set a data variable for each document as True if it is locked on IRB PreReview submission, False if not.
+- Set a data variable for each document as True if it will included in the zip file of documents sent to the IRB for PreReview submission, False if not.
 - For As Applicable documents only, the drug_dev enum data dictionary that is used to populate a dropdown of document types later is built.
 
 The script ends with checking to see if either of the required documents were previously uploaded and a refresh of PB data indicates they are no longer required.  If so, all previously updated documents no longer required are deleted.
+
+The workflow next proceeds to a Parallel Gateway, which allows the user to pick any of the available document options.  An Exclusive Gateway is in the paths for Package Inserts and Investigator Brochures, each of which checks the respective variables _isPackageInsert_ or _isInvestBrochure_ to see if the document is required.  Each required document will be available in the workflow navigation menu and documents not required will not.
+
+Both of the User Tasks to for uploading Package Inserts or Investigator Brochures are configured with the document code in the  Both also allow for multiple
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/d17d92c9-7380-4f5c-a147-d2e18da1749c)
 
