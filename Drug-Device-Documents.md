@@ -23,7 +23,7 @@ The script ends with checking to see if either of the required documents were pr
 
 The workflow next proceeds to a Parallel Gateway, which allows the user to pick any of the available document options.  An Exclusive Gateway is in the paths for Package Inserts and Investigator Brochures, each of which checks the respective variables _isPackageInsert_ or _isInvestBrochure_ to see if the document is required.  Each required document will be available in the workflow navigation menu and documents not required will not.
 
-Both of the User Tasks to for uploading Package Inserts or Investigator Brochures are configured with the document code in the  Both also allow for multiple
+Both of the User Tasks for uploading Package Inserts or Investigator Brochures are configured with the document code in the Form Field ID. Both also require multiple documents to be uploaded, 
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/d17d92c9-7380-4f5c-a147-d2e18da1749c)
 
