@@ -23,7 +23,9 @@ The script ends with checking to see if either of the required documents were pr
 
 The workflow next proceeds to a Parallel Gateway, which allows the user to pick any of the available document options.  An Exclusive Gateway is in the paths for Package Inserts and Investigator Brochures, each of which checks the respective variables _isPackageInsert_ or _isInvestBrochure_ to see if the document is required.  Each required document will be available in the workflow navigation menu and documents not required will not.
 
-Both of the User Tasks for uploading Package Inserts or Investigator Brochures are configured with the document code in the Form Field ID. Both also require multiple documents to be uploaded, 
+Both of the User Tasks for uploading Package Inserts or Investigator Brochures are configured with the document code in the Form Field ID. Both also require multiple documents to be uploaded, so a repeating section configuration is used to include the Form Field ID with the document code and the associated configurable metadata fields, ShortDesc, VerDate and Lang.  The Investigator Brochure also has a unique metadata field, Name, included in its repeating section.
+
+The _As Applicable_ User Task is configured to allow the user to add one or more documents in the remaining Drug/Device categories.  The drug_dev enum data dictionary described above in the _Load Data_ section is used to populate the dropdown of the AsApplDrugDeviceDocType Form Field, which allows the Coordinator to select which category of _As Applicable_ documents to upload.  The AsApplDrugDeviceDoc Form Field uses the doc_code Property ID to set the category with the AsApplDrugDeviceDocType.value as its Value.
 
 ![image.png](https://images.zenhubusercontent.com/5f0623d8a1d620a9f39301dc/d17d92c9-7380-4f5c-a147-d2e18da1749c)
 
